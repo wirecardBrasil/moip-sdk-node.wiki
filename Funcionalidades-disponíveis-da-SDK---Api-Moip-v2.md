@@ -36,15 +36,47 @@
 - [ ] Criar um multipagamentos
 - [ ] Consultar um multipagamento
 
-#### OAuth
+#### ~~OAuth~~
 - [x] Criar um App
 - [x] Gerar token OAuth
 - [x] Atualizar token OAuth
+
+#### Contas Moip
+- [ ] Verificar se usuário já possui Conta Moip 
+- [ ] Criar Conta Moip
+- [ ] Consultar Conta Moip
+
+#### Contas Bancárias
+- [ ] Criar Conta Bancária
+- [ ] Consultar Conta Bancária
+- [ ] Deletar Conta Bancária
+- [ ] Atualizar Conta Bancária
+- [ ] Listar Todas Contas Bancárias
+
+#### Saldo Moip
+- [ ] Consultar Saldos
+
+#### Lançamentos
+- [ ] Consultar Lançamento
+- [ ] Listar Todos Lançamentos
+
+#### Transferências
+- [ ] Criar Transferência
+- [ ] Consultar Transferência
+- [ ] Reverter Transferência
+- [ ] Listar Todas Transferências
+
+#### Conciliação
+- [ ] Obter arquivo de vendas
+- [ ] Obter Arquivo Financeiro
 
 #### ~~Webhooks~~
 - [x] Reenviar Webhook
 - [x] Listar um Webhook
 - [x] Listar Webhooks enviados
+
+#### ~~Simuladores~~
+- [x] Autorização de Pagamento
 
 #### ~~Preferências de Notificação~~
 - [x] Criar preferência de notificação
