@@ -75,11 +75,11 @@
 - [x] Listar um Webhook
 - [x] Listar Webhooks enviados
 
-#### ~~Simuladores~~
-- [x] Autorização de Pagamento
-
 #### ~~Preferências de Notificação~~
 - [x] Criar preferência de notificação
 - [x] Consultar preferência de notificação
 - [x] Remover preferência de notificação
 - [x] Listar todas preferências de notificação
+
+#### ~~Simuladores~~
+- [x] Autorização de Pagamento
