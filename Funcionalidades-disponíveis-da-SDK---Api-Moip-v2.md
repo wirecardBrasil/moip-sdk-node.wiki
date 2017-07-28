@@ -1,19 +1,19 @@
 ### Funcionalidades da SDK - Moip V2
 
 #### Clientes
-- [x] Criar um cliente
-- [x] Consultar um cliente
+- [x] ~~Criar um cliente~~
+- [x] ~~Consultar um cliente~~
 - [ ] Adicionar um cartão de crédito
 - [ ] Deletar um cartão de crédito
   
 #### ~~Pedidos~~
-- [x] Criar um pedido
-- [x] Consultar um pedido
-- [x] Listar todos os pedidos
+- [x] ~~Criar um pedido~~
+- [x] ~~Consultar um pedido~~
+- [x] ~~Listar todos os pedidos~~
 
 #### Pagamentos
-- [x] Criar um pagamento
-- [x] Consultar um pagamento
+- [x] ~~Criar um pagamento~~
+- [x] ~~Consultar um pagamento~~
 - [ ] Capturar pagamento pré-autorizado
 - [ ] Cancelar pagamento pré-autorizado
 
@@ -37,9 +37,9 @@
 - [ ] Consultar um multipagamento
 
 #### ~~OAuth~~
-- [x] Criar um App
-- [x] Gerar token OAuth
-- [x] Atualizar token OAuth
+- [x] ~~Criar um App~~
+- [x] ~~Gerar token OAuth~~
+- [x] ~~Atualizar token OAuth~~
 
 #### Contas Moip
 - [ ] Verificar se usuário já possui Conta Moip 
@@ -71,15 +71,15 @@
 - [ ] Obter Arquivo Financeiro
 
 #### ~~Webhooks~~
-- [x] Reenviar Webhook
-- [x] Listar um Webhook
-- [x] Listar Webhooks enviados
+- [x] ~~Reenviar Webhook~~
+- [x] ~~Listar um Webhook~~
+- [x] ~~Listar Webhooks enviados~~
 
 #### ~~Preferências de Notificação~~
-- [x] Criar preferência de notificação
-- [x] Consultar preferência de notificação
-- [x] Remover preferência de notificação
-- [x] Listar todas preferências de notificação
+- [x] ~~Criar preferência de notificação~~
+- [x] ~~Consultar preferência de notificação~~
+- [x] ~~Remover preferência de notificação~~
+- [x] ~~Listar todas preferências de notificação~~
 
 #### ~~Simuladores~~
-- [x] Autorização de Pagamento
+- [x] ~~Autorização de Pagamento~~
