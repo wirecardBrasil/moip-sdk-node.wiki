@@ -9,44 +9,46 @@
 - [x] ~~Alterar plano~~
 
 #### Assinantes
-- [ ] Criar Assinante
-- [ ] Listar Assinante
-- [ ] Consultar Assinante
-- [ ] Alterar Assinante
-- [ ] Atualizar Cartão do Assinante
+- [x] ~~Criar Assinante~~
+- [x] ~~Listar Assinante~~
+- [x] ~~Consultar Assinante~~
+- [x] ~~Alterar Assinante~~
+- [x] ~~Atualizar Cartão do Assinante~~
 
 #### Assinaturas
-- [ ] Criar Assinaturas
-- [ ] Listar Todas Assinaturas
-- [ ] Consultar Detalhes de Uma Assinatura
-- [ ] Suspender Assinatura
-- [ ] Reativar Assinatura
-- [ ] Cancelar Assinatura
-- [ ] Alterar Assinatura
+- [x] ~~Criar Assinaturas~~
+- [x] ~~Listar Todas Assinaturas~~
+- [x] ~~Consultar Detalhes de Uma Assinatura~~
+- [x] ~~Suspender Assinatura~~
+- [x] ~~Reativar Assinatura~~
+- [x] ~~Cancelar Assinatura~~
+- [x] ~~Alterar Assinatura~~ *
 
 #### Faturas
-- [ ] Listar Todas as Faturas de Uma Assinatura
-- [ ] Consultar Detalhes de Uma Fatura
+- [x] ~~Listar Todas as Faturas de Uma Assinatura~~
+- [x] ~~Consultar Detalhes de Uma Fatura~~
 
 #### Pagamentos
-- [ ] Listar Todos os Pagamentos de Uma Fatura
-- [ ] Consultar Detalhes de Um Pagamento da Assinatura
+- [x] ~~Listar Todos os Pagamentos de Uma Fatura~~
+- [ ] Consultar Detalhes de Um Pagamento da Assinatura *
 
 #### Cupons
-- [ ] Criar Coupon
-- [ ] Associar um Coupon a Assinatura Existente
-- [ ] Associar Um Coupon a Uma Nova Assinatura
-- [ ] Consultar Coupon
-- [ ] Reativar Assinatura
-- [ ] Listar Coupons
-- [ ] Excluir coupon de uma assinatura
+- [x] ~~Criar Coupon~~
+- [x] ~~Associar um Coupon a Assinatura Existente~~ *
+- [ ] Associar Um Coupon a Uma Nova Assinatura *
+- [x] ~~Consultar Coupon~~
+- [x] ~~Reativar Assinatura~~
+- [x] ~~Listar Coupons~~
+- [ ] Excluir coupon de uma assinatura *
 
 #### Retentativas
-- [ ] Retentativa de um pagamento
-- [ ] Criar Regras de Retentativas Automáticas
+- [ ] Retentativa de um pagamento *
+- [ ] Criar Regras de Retentativas Automáticas *
 
 #### Preferências de notificação
-- [ ] Criar Preferência de Notificação
+- [x] ~~Criar Preferência de Notificação~~
+
+*Possui limitações de teste em ambiente sandbox.
 
 
 
