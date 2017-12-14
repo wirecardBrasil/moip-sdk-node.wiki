@@ -14,15 +14,15 @@
 #### Pagamentos
 - [x] ~~Criar um pagamento~~
 - [x] ~~Consultar um pagamento~~
-- [ ] Capturar pagamento pré-autorizado
-- [ ] Cancelar pagamento pré-autorizado
+- [x] ~~Capturar pagamento pré-autorizado~~
+- [x] ~~Cancelar pagamento pré-autorizado~~
 
 #### Custódia(Beta)
 - [ ] Criar um pagamento com custódia
 - [ ] Liberação de custódia
 
 #### Reembolsos
-- [ ] Reembolsar pagamento
+- [x] ~~Reembolsar pagamento~~
 - [ ] Reembolsar pedido
 - [ ] Consultar reembolso
 - [ ] Listar reembolsos do pagamento
@@ -43,15 +43,15 @@
 
 #### Contas Moip
 - [ ] Verificar se usuário já possui Conta Moip 
-- [ ] Criar Conta Moip
-- [ ] Consultar Conta Moip
+- [x] ~~Criar Conta Moip~~
+- [x] ~~Consultar Conta Moip~~
 
 #### Contas Bancárias
-- [ ] Criar Conta Bancária
-- [ ] Consultar Conta Bancária
-- [ ] Deletar Conta Bancária
+- [x] ~~Criar Conta Bancária~~
+- [x] ~~Consultar Conta Bancária~~
+- [x] ~~Deletar Conta Bancária~~
 - [ ] Atualizar Conta Bancária
-- [ ] Listar Todas Contas Bancárias
+- [x] ~~Listar Todas Contas Bancárias~~
 
 #### Saldo Moip
 - [ ] Consultar Saldos
