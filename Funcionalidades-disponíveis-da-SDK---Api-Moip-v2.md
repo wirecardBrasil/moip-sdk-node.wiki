@@ -37,9 +37,9 @@
 - [ ] Consultar um multipagamento
 
 #### ~~OAuth~~
-- [x] ~~Criar um App~~
+- [x] ~~Solicitar permissões de acesso ao usuário~~
 - [x] ~~Gerar token OAuth~~
-- [x] ~~Atualizar token OAuth~~
+- [ ] Atualizar token OAuth
 
 #### Contas Moip
 - [ ] Verificar se usuário já possui Conta Moip 
