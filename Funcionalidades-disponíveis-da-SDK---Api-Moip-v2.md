@@ -23,7 +23,8 @@
 
 #### Reembolsos
 - [x] ~~Reembolsar pagamento~~
-- [ ] Reembolsar pedido
+- [x] ~~Reembolsar pedido~~
+- [ ] Adicionar testes para reembolso via Conta Bancária e via Conta Moip
 - [ ] Consultar reembolso
 - [ ] Listar reembolsos do pagamento
 - [ ] Listar reembolsos do pedido
