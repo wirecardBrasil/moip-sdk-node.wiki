@@ -72,7 +72,6 @@
 - [ ] Obter Arquivo Financeiro
 
 #### ~~Webhooks~~
-- [x] ~~Reenviar Webhook~~
 - [x] ~~Listar um Webhook~~
 - [x] ~~Listar Webhooks enviados~~
 
