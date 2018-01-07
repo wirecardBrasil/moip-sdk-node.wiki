@@ -78,6 +78,7 @@
 
 #### ~~Preferências de Notificação~~
 - [x] ~~Criar preferência de notificação~~
+- [ ] Criar preferência de notificação para o App
 - [x] ~~Consultar preferência de notificação~~
 - [x] ~~Remover preferência de notificação~~
 - [x] ~~Listar todas preferências de notificação~~
