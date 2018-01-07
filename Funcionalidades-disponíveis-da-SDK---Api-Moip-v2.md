@@ -18,8 +18,8 @@
 - [x] ~~Cancelar pagamento pré-autorizado~~
 
 #### Custódia(Beta)
-- [ ] Criar um pagamento com custódia
-- [ ] Liberação de custódia
+- [x] ~~Criar um pagamento com custódia~~
+- [x] ~~Liberação de custódia~~
 
 #### Reembolsos
 - [x] ~~Reembolsar pagamento~~
