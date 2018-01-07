@@ -3,8 +3,8 @@
 #### Clientes
 - [x] ~~Criar um cliente~~
 - [x] ~~Consultar um cliente~~
-- [ ] Adicionar um cartão de crédito
-- [ ] Deletar um cartão de crédito
+- [x] ~~Adicionar um cartão de crédito~~
+- [x] ~~Deletar um cartão de crédito~~
   
 #### ~~Pedidos~~
 - [x] ~~Criar um pedido~~
