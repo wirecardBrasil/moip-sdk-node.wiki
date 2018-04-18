@@ -25,17 +25,17 @@
 - [x] ~~Reembolsar pagamento~~
 - [x] ~~Reembolsar pedido~~
 - [ ] Adicionar testes para reembolso via Conta Bancária e via Conta Moip
-- [ ] Consultar reembolso
-- [ ] Listar reembolsos do pagamento
-- [ ] Listar reembolsos do pedido
+- [x] ~~Consultar reembolso~~
+- [x] ~~Listar reembolsos do pagamento~~
+- [x] ~~Listar reembolsos do pedido~~
 
 #### Multipedidos
-- [ ] Criar um multipedido
-- [ ] Consultar um multipedido
+- [x] ~~Criar um multipedido~~
+- [x] ~~Consultar um multipedido~~
 
 #### Multipagamentos
-- [ ] Criar um multipagamentos
-- [ ] Consultar um multipagamento
+- [x] ~~Criar um multipagamentos~~
+- [x] ~~Consultar um multipagamento~~
 
 #### ~~OAuth~~
 - [x] ~~Solicitar permissões de acesso ao usuário~~
