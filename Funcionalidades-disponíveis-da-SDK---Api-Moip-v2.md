@@ -55,17 +55,17 @@
 - [x] ~~Listar Todas Contas Bancárias~~
 
 #### Saldo Moip
-- [ ] Consultar Saldos
+- [x] Consultar Saldos
 
 #### Lançamentos
 - [ ] Consultar Lançamento
 - [ ] Listar Todos Lançamentos
 
 #### Transferências
-- [ ] Criar Transferência
-- [ ] Consultar Transferência
-- [ ] Reverter Transferência
-- [ ] Listar Todas Transferências
+- [x] Criar Transferência
+- [x] Consultar Transferência
+- [x] Reverter Transferência
+- [x] Listar Todas Transferências
 
 #### Conciliação
 - [ ] Obter arquivo de vendas
